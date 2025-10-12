@@ -4,7 +4,7 @@ class addparenthese {
      public List<Integer> diffWaysToCompute(String expression) {
         LinkedList<Integer> ways=new LinkedList<>();
       if (expression.chars().allMatch(Character::isDigit)) {
-            ways.add(Integer.parseInt(expression));
+            ways.add(Integer.valueOf(expression));
             return ways;
         }
         for(int i=0;i<expression.length();i++)
